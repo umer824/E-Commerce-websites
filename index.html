@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MAISON | Premium Fashion</title>
+  <meta name="description" content="Premium fashion engineered with elegance. Timeless classics for the modern aesthetic.">
+  <link rel="manifest" href="manifest.json">
+  
+  <!-- CSS -->
+  <link rel="stylesheet" href="css/styles.css">
+  
+  <!-- Icons (Phosphor Icons - clean and modern) -->
+  <script src="https://unpkg.com/@phosphor-icons/web"></script>
+</head>
+<body>
+  
+  <!-- Navbar -->
+  <nav class="navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="#/" class="nav-logo">MAISON</a>
+      <ul class="nav-links">
+        <li><a href="#/" class="nav-link">Home</a></li>
+        <li><a href="#/products" class="nav-link">Shop</a></li>
+      </ul>
+      <div class="nav-search" style="display: flex; align-items: center; background: var(--bg-tertiary); padding: 0.25rem 0.75rem; border-radius: 99px; margin: 0 1rem;">
+        <i class="ph ph-magnifying-glass text-muted"></i>
+        <input type="text" id="global-search" placeholder="Search products..." style="border: none; background: transparent; padding: 0.25rem 0.5rem; font-size: 0.875rem; color: var(--text-primary); outline: none; width: 150px;">
+      </div>
+      <div class="nav-actions">
+        <button id="btn-theme-toggle" class="nav-link" aria-label="Toggle Theme">
+          <i class="ph ph-moon" id="theme-icon" style="font-size: 1.25rem;"></i>
+        </button>
+        <a href="#/wishlist" class="nav-link cart-icon-wrap" aria-label="Wishlist" style="position: relative;">
+          <i class="ph ph-heart" style="font-size: 1.25rem;"></i>
+          <span class="cart-badge" id="wishlist-badge" style="display: none; background: var(--error);">0</span>
+        </a>
+        <button id="btn-login" class="nav-link" aria-label="Login / Account">
+          <i class="ph ph-user" style="font-size: 1.25rem;"></i>
+        </button>
+        <button id="btn-cart" class="cart-icon-wrap" aria-label="Open Cart">
+          <i class="ph ph-shopping-bag" style="font-size: 1.25rem;"></i>
+          <span class="cart-badge" id="cart-badge">0</span>
+        </button>
+        <button id="btn-mobile-menu" class="nav-link mobile-menu-btn" aria-label="Menu" style="display: none;">
+          <i class="ph ph-list" style="font-size: 1.5rem;"></i>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobile-menu">
+    <div style="display: flex; align-items: center; background: var(--bg-tertiary); padding: 0.5rem 1rem; border-radius: 4px; margin-bottom: 1rem;">
+      <i class="ph ph-magnifying-glass text-muted"></i>
+      <input type="text" id="mobile-search" placeholder="Search..." style="border: none; background: transparent; padding: 0.5rem; width: 100%; color: var(--text-primary); outline: none;">
+    </div>
+    <a href="#/" class="nav-link" style="font-size: 1.125rem;">Home</a>
+    <a href="#/products" class="nav-link" style="font-size: 1.125rem;">Shop All</a>
+    <a href="#/products?category=outerwear" class="nav-link text-muted">Outerwear</a>
+    <a href="#/products?category=accessories" class="nav-link text-muted">Accessories</a>
+  </div>
+
+  <!-- App Entry Point for SPA Content -->
+  <main id="app">
+    <!-- Dynamic content will be injected here by app.js -->
+    <div style="height: 100vh; display: flex; align-items: center; justify-content: center;">
+      <p class="text-muted">Loading MAISON experience...</p>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer style="background-color: var(--bg-tertiary); padding: 4rem 0 2rem; margin-top: auto; border-top: 1px solid var(--border);">
+    <div class="container">
+      <div class="grid grid-cols-4" style="margin-bottom: 3rem;">
+        <div>
+          <h3 class="nav-logo" style="margin-bottom: 1rem;">MAISON</h3>
+          <p class="text-muted" style="font-size: 0.875rem;">Premium fashion engineered with elegance. Timeless classics for the modern aesthetic.</p>
+        </div>
+        <div>
+          <h4 style="margin-bottom: 1rem;">Shop</h4>
+          <ul style="display: flex; flex-direction: column; gap: 0.5rem; color: var(--text-secondary); font-size: 0.875rem;">
+            <li><a href="#/products?category=outerwear">Outerwear</a></li>
+            <li><a href="#/products?category=dresses">Dresses</a></li>
+            <li><a href="#/products?category=accessories">Accessories</a></li>
+            <li><a href="#/products?category=essentials">Essentials</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 style="margin-bottom: 1rem;">Customer Care</h4>
+          <ul style="display: flex; flex-direction: column; gap: 0.5rem; color: var(--text-secondary); font-size: 0.875rem;">
+            <li><a href="#">Contact Us</a></li>
+            <li><a href="#">Shipping & Returns</a></li>
+            <li><a href="#">FAQ</a></li>
+            <li><a href="#/admin">Admin Panel</a></li>
+            <li><a href="#">Size Guide</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 style="margin-bottom: 1rem;">Newsletter</h4>
+          <p class="text-muted" style="font-size: 0.875rem; margin-bottom: 1rem;">Subscribe to receive updates, access to exclusive deals, and more.</p>
+          <div style="display: flex; gap: 0.5rem;">
+            <input type="email" placeholder="Enter your email" class="input" style="padding: 0.5rem 1rem;">
+            <button class="btn btn-accent" style="padding: 0.5rem 1rem;">Subscribe</button>
+          </div>
+        </div>
+      </div>
+      <div style="border-top: 1px solid var(--border); padding-top: 2rem; display: flex; justify-content: space-between; align-items: center; color: var(--text-secondary); font-size: 0.875rem;">
+        <p>&copy; 2025 MAISON. All rights reserved.</p>
+        <div style="display: flex; gap: 1rem;">
+          <a href="#"><i class="ph ph-instagram-logo" style="font-size: 1.25rem;"></i></a>
+          <a href="#"><i class="ph ph-twitter-logo" style="font-size: 1.25rem;"></i></a>
+          <a href="#"><i class="ph ph-pinterest-logo" style="font-size: 1.25rem;"></i></a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Global Overlays & Modals -->
+  <div class="overlay" id="global-overlay"></div>
+
+  <!-- Cart Drawer -->
+  <aside class="drawer" id="cart-drawer">
+    <div class="drawer-header">
+      <h3>Your Cart</h3>
+      <button class="close-btn" id="close-cart">&times;</button>
+    </div>
+    <div class="drawer-body" id="cart-items-container">
+      <!-- Cart items injected here -->
+      <p class="text-muted text-center" style="margin-top: 2rem;">Your cart is empty.</p>
+    </div>
+    <div class="drawer-footer">
+      <div class="flex justify-between items-center" style="margin-bottom: 1rem;">
+        <span class="text-muted">Subtotal</span>
+        <span class="product-price" id="cart-subtotal">$0.00</span>
+      </div>
+      <p class="text-muted" style="font-size: 0.75rem; margin-bottom: 1rem;">Shipping, taxes, and discounts calculated at checkout.</p>
+      <button class="btn btn-accent btn-block" id="btn-checkout">Checkout</button>
+    </div>
+  </aside>
+
+  <!-- Login/Auth Modal -->
+  <div class="modal" id="login-modal">
+    <button class="close-btn" id="close-login" style="position: absolute; top: 1rem; right: 1rem;">&times;</button>
+    
+    <div id="auth-step-1">
+      <h3 style="margin-bottom: 0.5rem; font-size: 1.5rem;">Welcome to MAISON</h3>
+      <p class="text-muted" style="margin-bottom: 1.5rem; font-size: 0.875rem;">Enter your email to sign in or create an account.</p>
+      <form id="form-email-login" onsubmit="event.preventDefault();">
+        <div style="margin-bottom: 1rem;">
+          <input type="email" id="auth-email" class="input" placeholder="Email address" required>
+        </div>
+        <button type="submit" class="btn btn-primary btn-block">Continue with Email</button>
+      </form>
+    </div>
+
+    <div id="auth-step-2" style="display: none;">
+      <h3 style="margin-bottom: 0.5rem; font-size: 1.5rem;">Check your email</h3>
+      <p class="text-muted" style="margin-bottom: 1.5rem; font-size: 0.875rem;">We've sent a 6-digit code to <strong id="display-email" class="text-primary"></strong>.</p>
+      <form id="form-otp-verify" onsubmit="event.preventDefault();">
+        <div style="margin-bottom: 1.5rem;">
+          <input type="text" id="auth-otp" class="input" placeholder="000000" maxlength="6" pattern="\d{6}" required style="text-align: center; letter-spacing: 0.5em; font-size: 1.25rem;">
+        </div>
+        <button type="submit" class="btn btn-primary btn-block">Verify & Sign In</button>
+        <button type="button" id="btn-resend-otp" class="btn btn-block" style="margin-top: 0.5rem; font-size: 0.875rem; color: var(--text-secondary);">Resend code</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Toast Notification Container -->
+  <div class="toast-container" id="toast-container"></div>
+
+  <!-- Scroll to Top Button -->
+  <button id="scroll-top" class="btn btn-accent" style="position: fixed; bottom: 2rem; left: 2rem; border-radius: 50%; width: 50px; height: 50px; z-index: 100; opacity: 0; visibility: hidden; transition: all 0.3s; display: flex; align-items: center; justify-content: center; box-shadow: 0 4px 12px rgba(0,0,0,0.3);">
+    <i class="ph ph-arrow-up" style="font-size: 1.5rem;"></i>
+  </button>
+
+  <!-- Scripts -->
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
